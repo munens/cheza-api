@@ -1,0 +1,6 @@
+.idea
+.env
+coverage
+dist
+node_modules
+logs/

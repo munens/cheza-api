@@ -1,0 +1,1 @@
+export {gameTypeParamsSchema} from './request-params-schemas';
